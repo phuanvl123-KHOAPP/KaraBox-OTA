@@ -1,8 +1,8 @@
 {
-  "versionCode": 440,
-  "versionName": "3.78",
-  "apkUrl": "https://github.com/phuanvl123-KHOAPP/KaraBox-OTA/releases/download/v3.78/KaraBox_v3.78_ota_test.apk",
-  "sha256": "e8ad2bd775353755193675fd55094137d8d461638d86f2fd473db60646763cd5",
+  "versionCode": 443,
+  "versionName": "3.81",
+  "apkUrl": "https://github.com/phuanvl123-KHOAPP/KaraBox-OTA/releases/download/v3.81/KaraBox_v3.81_clean.apk",
+  "sha256": "f5595ec3477747153cd04b0348dc0bcd9ce7b7b1ef6e6c171d9e42b927b8bb2c",
   "isMandatory": false,
-  "changelog": "3.78 (vc 440): ban test OTA moi - cung OTA installer MKPlayer, LicenseGuard keys, QR/catalogue, font Viet. De test lai luong cap nhat tu 3.77."
+  "changelog": "3.81 (vc 443): ban sach cuoi - OTA installer MKPlayer, LicenseGuard keys, QR/catalogue, 2 View, font Viet. Da xac nhan het loi 403/55s sau khi lam moi mang."
 }
