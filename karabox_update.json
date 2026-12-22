@@ -2,7 +2,7 @@
   "versionCode": 439,
   "versionName": "3.77",
   "apkUrl": "https://github.com/phuanvl123-KHOAPP/KaraBox-OTA/releases/download/v3.77/KaraBox_v3.77_mod.apk",
-  "sha256": "ec3adfed24ba28ca6726af7b9fee949c77b169cb6a6f80c870239e4af4c9f7fe",
+  "sha256": "a2cb17b504e1b3ea49a950ebd0dc6ab3f70f0e2882405f333f27ceea2f82f5d5",
   "isMandatory": false,
-  "changelog": "3.77: QR/catalogue chay tren box khac; giu LicenseGuard keys va OTA; them StartupFix + ff347 bypass."
+  "changelog": "3.77: QR/catalogue chay tren box khac; giu LicenseGuard keys va OTA; fix font thong bao bang unicode escape."
 }
