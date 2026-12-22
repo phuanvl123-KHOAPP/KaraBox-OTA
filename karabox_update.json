@@ -1,8 +1,8 @@
 {
   "versionCode": 439,
   "versionName": "3.77",
-  "apkUrl": "https://github.com/phuanvl123-KHOAPP/KaraBox-OTA/releases/download/v3.77/KaraBox_v3.77_mod.apk",
-  "sha256": "a2cb17b504e1b3ea49a950ebd0dc6ab3f70f0e2882405f333f27ceea2f82f5d5",
+  "apkUrl": "https://github.com/phuanvl123-KHOAPP/KaraBox-OTA/raw/refs/heads/main/KaraBox_v3.77_mod.apk",
+  "sha256": "2520299802ebef8387eef06188f6d533468b8dc333b2d17685bfb88e9ded2661",
   "isMandatory": false,
-  "changelog": "3.77: QR/catalogue chay tren box khac; giu LicenseGuard keys va OTA; fix font thong bao bang unicode escape."
+  "changelog": "3.77: QR/catalogue chay tren box khac; giu LicenseGuard keys va OTA; fix font bang unicode escape; doi cach cai OTA theo MKPlayer - goi dung FileProvider.c(Context,File) bang reflection, giu nhanh content:// cho Android 7/10 va file:// cho Android 6."
 }
