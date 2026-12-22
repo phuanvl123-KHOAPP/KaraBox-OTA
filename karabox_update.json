@@ -1,8 +1,8 @@
 {
-  "versionCode": 434,
-  "versionName": "3.72",
-  "apkUrl": "https://github.com/phuanvl123-KHOAPP/KaraBox-OTA/releases/download/v3.72/KaraBox_v3.72_mod.apk",
-  "sha256": "0d8f1407ebffd00cd5c01d8acede842de56d4ee28f41a2b35a7ce27f943aa1a3",
+  "versionCode": 439,
+  "versionName": "3.77",
+  "apkUrl": "https://github.com/phuanvl123-KHOAPP/KaraBox-OTA/releases/download/v3.77/KaraBox_v3.77_mod.apk",
+  "sha256": "ec3adfed24ba28ca6726af7b9fee949c77b169cb6a6f80c870239e4af4c9f7fe",
   "isMandatory": false,
-  "changelog": "Sua cach goi trinh cai dat OTA theo MKPlayer (FileProvider.getUriForFile), tranh loi cai ban cap nhat tren Android 7."
+  "changelog": "3.77: QR/catalogue chay tren box khac; giu LicenseGuard keys va OTA; them StartupFix + ff347 bypass."
 }
