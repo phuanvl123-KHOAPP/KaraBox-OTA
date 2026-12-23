@@ -1,8 +1,8 @@
 {
-  "versionCode": 443,
-  "versionName": "3.81",
-  "apkUrl": "https://github.com/phuanvl123-KHOAPP/KaraBox-OTA/releases/download/v3.81/KaraBox_v3.81_clean.apk",
-  "sha256": "f5595ec3477747153cd04b0348dc0bcd9ce7b7b1ef6e6c171d9e42b927b8bb2c",
+  "versionCode": 444,
+  "versionName": "3.82",
+  "apkUrl": "https://github.com/phuanvl123-KHOAPP/KaraBox-OTA/releases/download/v3.82/KaraBox_v3.82_mod.apk",
+  "sha256": "1375a3ee4acb5cb39cd40e3f63b11014869af8478b09c6f7309de59b76bac5e6",
   "isMandatory": false,
-  "changelog": "3.81 (vc 443): ban sach cuoi - OTA installer MKPlayer, LicenseGuard keys, QR/catalogue, 2 View, font Viet. Da xac nhan het loi 403/55s sau khi lam moi mang."
+  "changelog": "3.82 (vc 444): sua loi 55s tat nhac va loi SoundCloud 401; giu kich hoat key + OTA + 2 View + font Viet."
 }
