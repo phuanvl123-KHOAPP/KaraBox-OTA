@@ -2,7 +2,7 @@
   "versionCode": 444,
   "versionName": "3.82",
   "apkUrl": "https://github.com/phuanvl123-KHOAPP/KaraBox-OTA/releases/download/v3.82/KaraBox_v3.82_mod.apk",
-  "sha256": "1375a3ee4acb5cb39cd40e3f63b11014869af8478b09c6f7309de59b76bac5e6",
+  "sha256": "d4bb50f317f515068e729762f8878b3101c21a06f480f8ad214833ec873a2c39",
   "isMandatory": false,
   "changelog": "3.82 (vc 444): sua loi 55s tat nhac va loi SoundCloud 401; giu kich hoat key + OTA + 2 View + font Viet."
 }
