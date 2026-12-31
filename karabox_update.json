@@ -1,8 +1,8 @@
 {
   "versionCode": 445,
   "versionName": "3.83",
-  "apkUrl": "https://github.com/phuanvl123-KHOAPP/KaraBox-OTA/raw/refs/heads/main/KaraBox_v3.83_mod.apk",
-  "sha256": "febc6cbbd859afb26028bfc7938780cacaff936327cbb2d8230ee9648ab7d9c7",
+  "apkUrl": "https://github.com/phuanvl123-KHOAPP/KaraBox-OTA/raw/refs/heads/main/KaraBox_v3.83r2_mod.apk",
+  "sha256": "cdd94b244b76a2c15005ec45ccc216fc8d81dd345a4e8bced77dc827561f7eed",
   "isMandatory": false,
   "changelog": "3.83 (vc 445): bo toggle 2 View, tu nhan dien 2 man cho thiet bi ngoai danh sach; fix crash mo Cai dat tren Android 7; an nut cap nhat 3.68 cu (chan update hang, tu update GitHub)."
 }
